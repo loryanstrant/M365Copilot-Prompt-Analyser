@@ -1,5 +1,17 @@
 # M365 Copilot Prompt Analyser
 
+> ## ⛔ Retired — replaced by Microsoft Copilot Insights
+>
+> **The M365 Copilot Prompt Analyser is retired and no longer maintained.** It has been replaced by
+> **[Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights)**, which
+> combines the Copilot Usage Reporter, the Copilot Prompt Analyser and the Cowork Reporter into a
+> single product.
+>
+> This repository is archived and read-only. Existing installations keep working and the setup
+> instructions below are left in place for reference, but they will not be updated. **New
+> installations should start with
+> [Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights).**
+
 Self-hosted prompt-quality reporting for **Microsoft 365 Copilot**. It ingests prompts from
 Microsoft Graph, sends each conversation to Azure OpenAI for quality, GCSE, sentiment and
 category scoring plus sensitive-information detection, stores the results in PostgreSQL, and

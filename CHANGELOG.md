@@ -3,6 +3,15 @@
 All notable changes to the M365 Copilot Prompt Analyser are recorded here.
 Versions follow [Semantic Versioning](https://semver.org/).
 
+## Retired — 2026-12-14
+
+The M365 Copilot Prompt Analyser is retired and no longer maintained. It has been replaced by
+[Microsoft Copilot Insights](https://github.com/loryanstrant/MicrosoftCopilot-Insights), which
+combines the Copilot Usage Reporter, the Copilot Prompt Analyser and the Cowork Reporter into a
+single product. This repository is archived and read-only; the unreleased work below never
+shipped and will not. Existing installations keep working, and the setup instructions in the
+README are left in place for reference.
+
 ## [Unreleased]
 
 Two suite-wide passes, neither released yet, plus the changes below.
